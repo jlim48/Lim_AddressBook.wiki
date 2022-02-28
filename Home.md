@@ -67,4 +67,4 @@ D.4) Work Instance 4: immediately following D.3 do a find using input that shoul
 Place screenshots of each find here.
 
 Section E: commit history screenshots showing github repo commits + code tree
-Section F: youtube link here
+Section F: https://youtu.be/uay-FWRQAqQ
